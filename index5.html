@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cyber Crime Report</title>
+  <style>
+    /* Reset default styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      background-color: #f0f0f0;
+    }
+
+    /* Header / Banner */
+    .banner {
+      background-color: #1e1e1e;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .banner h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .banner p {
+      margin: 5px 0;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 10px 10px 0 10px;
+      padding: 10px 20px;
+      background-color: #ff4d4d;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background-color 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #e60000;
+    }
+
+    /* Scrolling text / ticker */
+    .scrolling-text-container {
+      width: 100%;
+      overflow: hidden;
+      background-color: #333;
+      color: white;
+      padding: 10px 0;
+      box-sizing: border-box;
+    }
+
+    .scrolling-text {
+      display: inline-block;
+      white-space: nowrap;
+      padding-left: 100%; /* Start off-screen */
+      animation: scroll-left 15s linear infinite;
+      font-size: 1.2rem;
+    }
+
+    @keyframes scroll-left {
+      0% {
+        transform: translateX(100%);
+      }
+      100% {
+        transform: translateX(-100%);
+      }
+    }
+
+    /* Main content grows */
+    .info {
+      flex: 1;
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+      text-align: center; /* Center-align text */
+    }
+
+    .info h2 {
+      margin-bottom: 15px;
+    }
+
+    .info p {
+      margin-bottom: 20px;
+      line-height: 1.6;
+      text-align: justify; /* keeps paragraphs neat */
+    }
+
+    .info img {
+      max-width: 80%;
+      border-radius: 10px;
+      margin: 20px auto;
+      display: block;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    /* Multiple image container */
+    .image-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .image-item {
+      text-align: center;
+      max-width: 250px;
+      flex: 1 1 200px;
+    }
+
+    .image-item img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .image-item img:hover {
+      transform: scale(1.05);
+    }
+
+    .image-caption {
+      margin-top: 10px;
+      font-weight: bold;
+      font-size: 1rem;
+      color: #333;
+      text-align: center;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .info img {
+        max-width: 100%;
+      }
+      .image-gallery {
+        flex-direction: column;
+        align-items: center;
+      }
+      .image-item {
+        width: 80%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="banner">
+    <h1>Cyber Crime Reporting Portal</h1>
+    <a href="report.html" class="btn">Report a Crime</a>
+    <a href="login.html" class="btn">Admin Login</a>
+  </header>
+
+  <!-- Fixed Scrolling ticker -->
+  <div class="scrolling-text-container">
+    <div class="scrolling-text">
+      Together we fight cybercrime. Stay safe online!
+    </div>
+  </div>
+
+  <section class="info">
+    <h2>About Cybercrime</h2>
+    <p>Cybercrime encompasses a wide range of malicious activities, including hacking, online fraud, phishing, identity theft, and other digital threats. This portal provides a safe and secure platform for victims to report incidents, ensuring that their information is protected while enabling authorities to take timely action. Our goal is to empower individuals to speak up against cybercrime and contribute to a safer online community.</p>
+    
+    <img src="assets/cybercrime-awareness.jpg" alt="Cybercrime Awareness">
+
+    <h2>Cybercrime Examples</h2>
+    <div class="image-gallery">
+      <div class="image-item">
+        <img src="assets/hacking.jpg" alt="Hacking Example">
+        <p class="image-caption">Hacking</p>
+      </div>
+      <div class="image-item">
+        <img src="assets/phishing.jpg" alt="Phishing Example">
+        <p class="image-caption">Phishing</p>
+      </div>
+      <div class="image-item">
+        <img src="assets/identity-theft.jpg" alt="Identity Theft Example">
+        <p class="image-caption">Identity Theft / Online Fraud</p>
+      </div>
+      <div class="image-item">
+        <img src="assets/cyber-bullying.jpg" alt="Cyber Bullying">
+        <p class="image-caption">Cyberbullying</p>
+      </div>
+    </div>
+
+    <p>These images illustrate some common types of cybercrime. Awareness is the first step to prevention. Always stay vigilant online and report suspicious activities immediately.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Cyber Crime Report Project | Student Demo</p>
+  </footer>
+</body>
+</html>

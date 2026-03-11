@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cyber Crime Report</title>
+  <style>
+    /* Reset default styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Make body full height and flex container */
+    html, body {
+      height: 100%;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* Header / Banner */
+    .banner {
+      background-color: #1e1e1e;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .banner h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .banner p {
+      margin: 5px 0;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 10px 10px 0 10px;
+      padding: 10px 20px;
+      background-color: #ff4d4d;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background-color 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #e60000;
+    }
+
+    /* Main content grows */
+    .info {
+      flex: 1;
+      padding: 40px 20px;
+      background-color: #f0f0f0;
+    }
+
+    .info h2 {
+      margin-bottom: 15px;
+    }
+
+    .info img {
+      max-width: 100%;
+      margin-top: 20px;
+      border-radius: 10px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+    }
+  </style>
+</head>
+<body>
+  <header class="banner">
+    <h1>Cyber Crime Reporting Portal</h1>
+    <p>Together we fight cybercrime. Stay safe online!</p>
+    <p>Digital Age, Digital Threats</p>
+    <a href="report.html" class="btn">Report a Crime</a>
+    <a href="login.html" class="btn">Admin Login</a>
+  </header>
+
+  <section class="info">
+    <h2>About Cybercrime</h2>
+    <p>Cybercrime encompasses a wide range of malicious activities, including hacking, online fraud, phishing, identity theft, and other digital threats. This portal provides a safe and secure platform for victims to report incidents, ensuring that their information is protected while enabling authorities to take timely action. Our goal is to empower individuals to speak up against cybercrime and contribute to a safer online community.</p>
+    <img src="assets/cybercrime.jpg" alt="Cybercrime Awareness">
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Cyber Crime Report Project | Student Demo</p>
+  </footer>
+</body>
+</html>

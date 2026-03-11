@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Report Cyber Crime</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Report a Cyber Crime</h2>
+    <form id="crimeForm">
+      <input type="text" id="name" placeholder="Your Full Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <select id="type" required>
+        <option value="">Select Crime Type</option>
+        
+        <option>Phishing</option>
+        <option>Hacking</option>
+        <option>Fraud</option>
+        <option>Identity Theft</option>
+      </select>
+      <textarea id="description" placeholder="Describe the incident..." required></textarea>
+      <button type="submit">Submit Report</button>
+    </form>
+  </div>
+</body>
+</html>

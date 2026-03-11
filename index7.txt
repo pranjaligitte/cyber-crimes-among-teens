@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cyber Crime Reporting Portal</title>
+  <style>
+    /* ==========================
+       Reset and Base Styles
+    ========================== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      background-color: #f0f0f0;
+    }
+
+    /* ==========================
+       Header / Banner
+    ========================== */
+    .banner {
+      background-color: #1e1e1e;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .banner h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .banner p {
+      margin: 5px 0;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 10px 10px 0 10px;
+      padding: 10px 20px;
+      background-color: #ff4d4d;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background-color 0.3s, transform 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #e60000;
+      transform: scale(1.05);
+    }
+
+    /* ==========================
+       Scrolling Text / Ticker
+    ========================== */
+    .scrolling-text-container {
+      width: 100%;
+      overflow: hidden;
+      background-color: #333;
+      color: white;
+      padding: 25px 0;
+      display: flex;
+      align-items: center; /* vertical centering */
+    }
+
+    .scrolling-text {
+      display: inline-block;
+      white-space: nowrap;
+      padding-left: 100%; /* Start off-screen */
+      animation: scroll-left 30s linear infinite;
+      font-size: 1.2rem;
+    }
+
+    @keyframes scroll-left {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+
+    /* ==========================
+       Main Content
+    ========================== */
+    .info {
+      flex: 1;
+      padding: 40px 20px 60px 20px; /* Added bottom padding */
+    }
+
+    .info h2 {
+      margin-bottom: 15px;
+    }
+
+    .info p {
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    /* ==========================
+       Cybercrime Examples Cards
+    ========================== */
+    .cybercrime-examples {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .crime-item {
+      width: 250px;
+      text-align: center;
+      border-radius: 10px;
+      background-color: #fff;
+      padding: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .crime-item img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    .crime-item h3 {
+      margin-bottom: 10px;
+      color: #ff4d4d;
+    }
+
+    .crime-item p {
+      font-size: 0.9rem;
+      line-height: 1.4;
+      color: #333;
+    }
+
+    .crime-item:hover {
+      transform: translateY(-5px);
+    }
+
+    /* ==========================
+       Footer
+    ========================== */
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+    }
+
+    /* ==========================
+       Responsive Adjustments
+    ========================== */
+    @media (max-width: 768px) {
+      .cybercrime-examples {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .crime-item {
+        width: 80%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Banner -->
+  <header class="banner">
+    <h1>Cyber Crime Reporting Portal</h1>
+    <a href="report2.html" class="btn">Report a Crime</a>
+    <a href="login.html" class="btn">Admin Login</a>
+  </header>
+
+  <!-- Scrolling Text / Ticker -->
+  <div class="scrolling-text-container">
+    <div class="scrolling-text">
+      ! Two sides, One Truth: Embrace the Web, Fight Cybercrime, Stay Safe Online ! 
+      &nbsp; ! Two sides, One Truth: Embrace the Web, Fight Cybercrime, Stay Safe Online !
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <section class="info">
+    <h2>About Cybercrime</h2>
+    <p>
+      Cybercrime encompasses a wide range of malicious activities, including hacking, online fraud, phishing, identity theft, and other digital threats. 
+      This portal provides a safe and secure platform for victims to report incidents, ensuring that their information is protected while enabling authorities to take timely action. 
+      Our goal is to empower individuals to speak up against cybercrime and contribute to a safer online community.
+    </p>
+
+    <!-- Cybercrime Examples Cards -->
+    <h2>Cybercrime Examples</h2>
+    <div class="cybercrime-examples">
+      
+      <div class="crime-item">
+        <img src="assets/hacking.jpg" alt="Computer screen with hacking illustration">
+        <h3>Hacking</h3>
+        <p>Unauthorized access to systems, networks, or devices to steal or manipulate data. Always use strong passwords and keep software updated.</p>
+      </div>
+
+      <div class="crime-item">
+        <img src="assets/phishing.jpg" alt="Phishing email example illustration">
+        <h3>Phishing</h3>
+        <p>Fraudulent attempts to obtain sensitive information via deceptive emails, messages, or websites. Never share personal info through suspicious links.</p>
+      </div>
+
+      <div class="crime-item">
+        <img src="assets/identity-theft.jpg" alt="Identity theft illustration">
+        <h3>Identity Theft</h3>
+        <p>Stealing personal information to impersonate someone else. Monitor your accounts regularly and report suspicious activity immediately.</p>
+      </div>
+
+      <div class="crime-item">
+        <img src="assets/cyber-bullying.jpg" alt="Cyber bullying illustration">
+        <h3>Cyber Bullying</h3>
+        <p>Harassment or bullying conducted online. Always report abusive behavior and maintain digital safety measures.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Cyber Crime Report Project | By Arya Sharvari & Pranjali</p>
+  </footer>
+
+</body>
+</html>

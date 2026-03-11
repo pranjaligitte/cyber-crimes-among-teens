@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cyber Crime Report</title>
+  <style>
+    /* Reset default styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      background-color: #f0f0f0;
+    }
+
+    /* Header / Banner */
+    .banner {
+      background-color: #1e1e1e;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .banner h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 10px 10px 0 10px;
+      padding: 10px 20px;
+      background-color: #ff4d4d;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background-color 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #e60000;
+    }
+
+    /* Scrolling text / ticker */
+    .scrolling-text-container {
+      width: 100%;
+      overflow: hidden;
+      background-color: #333;
+      color: white;
+      padding: 20px 0;
+      box-sizing: border-box;
+      height: 60px;
+      display: flex;
+      align-items: center;
+    }
+
+    .scrolling-text {
+      display: inline-block;
+      white-space: nowrap;
+      padding-left: 100%;
+      animation: scroll-left 15s linear infinite;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    @keyframes scroll-left {
+      0% {
+        transform: translateX(100%);
+      }
+      100% {
+        transform: translateX(-100%);
+      }
+    }
+
+    /* Main content */
+    .info {
+      flex: 1;
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .info h2 {
+      margin-bottom: 15px;
+    }
+
+    .info p {
+      margin-bottom: 20px;
+      line-height: 1.6;
+      text-align: justify;
+    }
+
+    .info img {
+      max-width: 80%;
+      border-radius: 10px;
+      margin: 20px auto;
+      display: block;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    /* Image gallery */
+    .image-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .image-item {
+      text-align: center;
+      max-width: 250px;
+      flex: 1 1 200px;
+    }
+
+    .image-item img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .image-item img:hover {
+      transform: scale(1.05);
+    }
+
+    .image-caption {
+      margin-top: 10px;
+      font-weight: bold;
+      font-size: 1rem;
+      color: #333;
+    }
+
+    /* Awareness section */
+    .awareness {
+      background: #fff3cd;
+      padding: 40px 20px;
+      margin: 30px auto;
+      max-width: 1000px;
+      border-left: 6px solid #ff9900;
+      border-radius: 10px;
+    }
+
+    .awareness h2 {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    /* Contact Us */
+    .contact {
+      background: #e6f7ff;
+      padding: 40px 20px;
+      margin: 30px auto;
+      max-width: 1000px;
+      border-left: 6px solid #0077cc;
+      border-radius: 10px;
+    }
+
+    .contact h2 {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .contact form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .contact input, .contact textarea {
+      padding: 10px;
+      border: 1px solid #aaa;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+
+    .contact button {
+      padding: 10px;
+      background: #0077cc;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    .contact button:hover {
+      background: #005fa3;
+    }
+
+    .success-message {
+      text-align: center;
+      font-size: 1.2rem;
+      color: green;
+      margin-top: 20px;
+      display: none;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+    }
+
+    @media (max-width: 768px) {
+      .info img {
+        max-width: 100%;
+      }
+      .image-gallery {
+        flex-direction: column;
+        align-items: center;
+      }
+      .image-item {
+        width: 80%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="banner">
+    <h1>Cyber Crime Reporting Portal</h1>
+    <a href="#awareness" class="btn">Awareness</a>
+    <a href="#contact" class="btn">Contact Us</a>
+    <a href="report.html" class="btn">Report a Crime</a>
+    <a href="login.html" class="btn">Admin Login</a>
+  </header>
+
+  <!-- Scrolling ticker -->
+  <div class="scrolling-text-container">
+    <div class="scrolling-text">
+      Together we fight cybercrime. Stay safe online!
+    </div>
+  </div>
+
+  <section class="info">
+    <h2>About Cybercrime</h2>
+    <p>Cybercrime encompasses a wide range of malicious activities, including hacking, online fraud, phishing, identity theft, and other digital threats. This portal provides a safe and secure platform for victims to report incidents, ensuring that their information is protected while enabling authorities to take timely action. Our goal is to empower individuals to speak up against cybercrime and contribute to a safer online community.</p>
+    
+    <img src="assets/cybercrime-awareness.jpg" alt="Cybercrime Awareness">
+
+    <h2>Cybercrime Examples</h2>
+    <div class="image-gallery">
+      <div class="image-item">
+        <img src="assets/hacking.jpg" alt="Hacking Example">
+        <p class="image-caption">Hacking</p>
+      </div>
+      <div class="image-item">
+        <img src="assets/phishing.jpg" alt="Phishing Example">
+        <p class="image-caption">Phishing</p>
+      </div>
+      <div class="image-item">
+        <img src="assets/identity-theft.jpg" alt="Identity Theft Example">
+        <p class="image-caption">Identity Theft / Online Fraud</p>
+      </div>
+      <div class="image-item">
+        <img src="assets/cyber-bullying.jpg" alt="Cyber Bullying">
+        <p class="image-caption">Cyberbullying</p>
+      </div>
+    </div>
+
+    <p>These images illustrate some common types of cybercrime. Awareness is the first step to prevention. Always stay vigilant online and report suspicious activities immediately.</p>
+  </section>
+
+  <!-- Awareness Section -->
+  <section id="awareness" class="awareness">
+    <h2>Cybersecurity Awareness</h2>
+    <p>Awareness is the key to prevention. Protect yourself online by following these steps:</p>
+    <ul style="text-align:left; max-width:800px; margin:20px auto; line-height:1.8;">
+      <li>Use strong, unique passwords and update them regularly.</li>
+      <li>Enable two-factor authentication wherever possible.</li>
+      <li>Never share personal information over untrusted platforms.</li>
+      <li>Be cautious of emails or messages asking for sensitive details (phishing).</li>
+      <li>Keep your devices updated with the latest security patches.</li>
+    </ul>
+  </section>
+
+  <!-- Contact Us Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+    <div class="success-message" id="successMessage">
+      ✅ Your form has been submitted to the IT Cell.
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Cyber Crime Report Project | Student Demo</p>
+  </footer>
+
+  <script>
+    // Simple form submission handler
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault(); // stop page reload
+      document.getElementById("successMessage").style.display = "block";
+      this.reset();
+    });
+  </script>
+</body>
+</html>
